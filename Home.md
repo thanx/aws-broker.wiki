@@ -1,5 +1,5 @@
 ## Contents
 
-* [Usage](../usage)
-* [Configuration](../configuration)
-* [Contributing](../contributing)
+* [Usage](usage)
+* [Configuration](configuration)
+* [Contributing](contributing)
