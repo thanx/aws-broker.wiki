@@ -14,7 +14,10 @@ The following options are available:
 | Option         | Default | Description                                      |
 |----------------|---------|--------------------------------------------------|
 | `enabled`      | true    | if false, don't trigger API calls to AWS         |
-| `queue_prefix` | nil     | prefix for default queue name (prefix-topic)     |
+| `queue_prefix` | nil     | prefix for default queue name (<prefix>-<topic>) |
+| `topic_prefix` | nil .   | prefix for topics (<prefix>_<topic>). Should be ASCII letters, numbers, underscores and hyphens. See http://docs.aws.amazon.com/sdk-for-ruby/v3/api/Aws/SNS/Resource.html |
+| `sns`          | Aws::SNS::Client.new     | An Aws::SNS::Client instance. |
+| `sqs`          | Aws::SQS::Client.new     | An Aws::SQS::Client instance. |
 
 ## AWS Client
 
