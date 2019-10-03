@@ -1,6 +1,6 @@
 # Contributing
 
-[aws-broker](https://github.com/Thanx/aws-broker) is built and maintained by the engg team at [Thanx](https://www.thanx.com/). You're encouraged to submit [pull requests](https://github.com/thanx/aws-broker/pulls), [propose features, and discuss issues](https://github.com/thanx/aws-broker/issues).
+[aws-broker](https://github.com/Thanx/aws-broker) is built and maintained by the eng team at [Thanx](https://www.thanx.com/). You're encouraged to submit [pull requests](https://github.com/thanx/aws-broker/pulls), [propose features, and discuss issues](https://github.com/thanx/aws-broker/issues).
 
 ## Fork the Project
 
